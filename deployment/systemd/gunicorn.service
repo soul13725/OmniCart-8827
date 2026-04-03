@@ -1,0 +1,18 @@
+[Unit]
+Description=SmartMart Gunicorn Service
+After=network.target
+
+[Service]
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/opt/smartmart/backend
+EnvironmentFile=/opt/smartmart/backend/.env
+Environment="PATH=/opt/smartmart/backend/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin"
+ExecStart=/opt/smartmart/backend/.venv/bin/gunicorn smartmart.wsgi:application --bind 0.0.0.0:8000 --workers 3 --timeout 120 --access-logfile - --error-logfile -
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

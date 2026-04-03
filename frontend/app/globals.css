@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 215 38% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 38% 14%;
+    --primary: 211 100% 43%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 48 100% 93%;
+    --secondary-foreground: 215 38% 14%;
+    --muted: 213 27% 94%;
+    --muted-foreground: 215 16% 40%;
+    --border: 214 23% 87%;
+    --input: 214 23% 87%;
+    --ring: 211 100% 43%;
+    --accent: 45 100% 58%;
+    --accent-foreground: 215 38% 14%;
+  }
+
+  .dark {
+    --background: 220 32% 10%;
+    --foreground: 210 40% 96%;
+    --card: 220 28% 14%;
+    --card-foreground: 210 40% 96%;
+    --primary: 208 100% 55%;
+    --primary-foreground: 216 33% 10%;
+    --secondary: 220 21% 20%;
+    --secondary-foreground: 210 40% 96%;
+    --muted: 220 17% 18%;
+    --muted-foreground: 214 20% 70%;
+    --border: 220 18% 24%;
+    --input: 220 18% 24%;
+    --ring: 208 100% 55%;
+    --accent: 45 96% 58%;
+    --accent-foreground: 216 33% 10%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply min-h-screen bg-background bg-grid-fade text-foreground antialiased;
+    font-family: var(--font-body), sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading), sans-serif;
+  }
+}
+
+@layer utilities {
+  .page-shell {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+}

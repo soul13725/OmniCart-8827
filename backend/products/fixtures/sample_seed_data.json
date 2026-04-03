@@ -1,0 +1,247 @@
+[
+  {
+    "model": "products.category",
+    "pk": 1,
+    "fields": {
+      "name": "Cold Drinks",
+      "slug": "cold-drinks",
+      "description": "Soft drinks, energy drinks, and sparkling refreshments.",
+      "is_active": true,
+      "display_order": 1,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 2,
+    "fields": {
+      "name": "Chips & Snacks",
+      "slug": "chips-snacks",
+      "description": "Savory snacks, munchies, and party-time bites.",
+      "is_active": true,
+      "display_order": 2,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 3,
+    "fields": {
+      "name": "Groceries",
+      "slug": "groceries",
+      "description": "Everyday pantry staples and cooking essentials.",
+      "is_active": true,
+      "display_order": 3,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 4,
+    "fields": {
+      "name": "Fruits",
+      "slug": "fruits",
+      "description": "Fresh produce sourced for daily baskets.",
+      "is_active": true,
+      "display_order": 4,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 5,
+    "fields": {
+      "name": "Vegetables",
+      "slug": "vegetables",
+      "description": "Farm-fresh greens and staple vegetables.",
+      "is_active": true,
+      "display_order": 5,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 6,
+    "fields": {
+      "name": "Dairy Products",
+      "slug": "dairy-products",
+      "description": "Milk, yogurt, butter, and cheese.",
+      "is_active": true,
+      "display_order": 6,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 7,
+    "fields": {
+      "name": "Medicines",
+      "slug": "medicines",
+      "description": "Health essentials and non-prescription care items.",
+      "is_active": true,
+      "display_order": 7,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 8,
+    "fields": {
+      "name": "Beauty Products",
+      "slug": "beauty-products",
+      "description": "Personal care, skincare, and grooming essentials.",
+      "is_active": true,
+      "display_order": 8,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 9,
+    "fields": {
+      "name": "Household Products",
+      "slug": "household-products",
+      "description": "Cleaning supplies and day-to-day home utility items.",
+      "is_active": true,
+      "display_order": 9,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 10,
+    "fields": {
+      "name": "Bakery",
+      "slug": "bakery",
+      "description": "Bread, buns, cakes, and fresh baked goods.",
+      "is_active": true,
+      "display_order": 10,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 1,
+    "fields": {
+      "category": 1,
+      "name": "Spark Cola 2L",
+      "slug": "spark-cola-2l",
+      "description": "Family-size cola bottle for everyday refreshment.",
+      "brand": "Spark",
+      "price": "120.00",
+      "discounted_price": "99.00",
+      "quantity_in_stock": 50,
+      "sku": "SM-CD-001",
+      "unit": "piece",
+      "expiry_date": null,
+      "rating": "4.40",
+      "featured": true,
+      "best_seller": true,
+      "is_active": true,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 2,
+    "fields": {
+      "category": 3,
+      "name": "Premium Basmati Rice 5kg",
+      "slug": "premium-basmati-rice-5kg",
+      "description": "Aromatic long-grain basmati rice ideal for daily meals.",
+      "brand": "Harvest Gold",
+      "price": "699.00",
+      "discounted_price": "649.00",
+      "quantity_in_stock": 30,
+      "sku": "SM-GR-001",
+      "unit": "kg",
+      "expiry_date": null,
+      "rating": "4.80",
+      "featured": true,
+      "best_seller": true,
+      "is_active": true,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 3,
+    "fields": {
+      "category": 4,
+      "name": "Washington Apples Pack",
+      "slug": "washington-apples-pack",
+      "description": "Crunchy imported apples packed fresh for fruit bowls.",
+      "brand": "Fresh Valley",
+      "price": "199.00",
+      "discounted_price": null,
+      "quantity_in_stock": 42,
+      "sku": "SM-FR-001",
+      "unit": "kg",
+      "expiry_date": "2026-12-31",
+      "rating": "4.60",
+      "featured": false,
+      "best_seller": true,
+      "is_active": true,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 4,
+    "fields": {
+      "category": 7,
+      "name": "Cold Relief Tablets",
+      "slug": "cold-relief-tablets",
+      "description": "Fast relief tablets for common cold symptoms.",
+      "brand": "CarePlus",
+      "price": "85.00",
+      "discounted_price": "78.00",
+      "quantity_in_stock": 75,
+      "sku": "SM-MD-001",
+      "unit": "packet",
+      "expiry_date": "2027-08-30",
+      "rating": "4.20",
+      "featured": false,
+      "best_seller": false,
+      "is_active": true,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 5,
+    "fields": {
+      "category": 10,
+      "name": "Whole Wheat Bread",
+      "slug": "whole-wheat-bread",
+      "description": "Soft whole wheat loaf baked fresh every morning.",
+      "brand": "BakeHouse",
+      "price": "55.00",
+      "discounted_price": null,
+      "quantity_in_stock": 60,
+      "sku": "SM-BK-001",
+      "unit": "piece",
+      "expiry_date": "2026-05-01",
+      "rating": "4.50",
+      "featured": true,
+      "best_seller": true,
+      "is_active": true,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  }
+]
